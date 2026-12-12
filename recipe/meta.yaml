@@ -3,7 +3,7 @@
 
 package:
   name: r-rjags
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3fb96d1f3bfeea370d545e4f5f79bae17e3512dfa5a1555413c608f0ea6a4252
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   rpaths:
     - lib/R/lib/
